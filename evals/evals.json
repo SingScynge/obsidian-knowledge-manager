@@ -1,0 +1,23 @@
+{
+  "skill_name": "obsidian-knowledge-manager",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "这是我今天的日记：我发现自己最近一直在刷短视频逃避写作，但真正让我痛苦的是我没有把时间用在自己的事业上。请帮我整理进 Obsidian。",
+      "expected_output": "Creates a capture-layer note using 【YYYY-MM-DD】主题 format, extracts multidimensional themes around avoidance, writing, career, self-sovereignty, content topics, and links to existing Worldview/Methods/Products pages.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "我把一段豆包对话放在 a local text file，帮我收录到知识库，并分流到现有目录，最后检查一下有没有断链。",
+      "expected_output": "Reads the provided source file, creates or updates an Inbox capture note, distills key points,分流 into existing Vault pages, adds bidirectional links, and reports link-check status.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "这段内容是关于一个正在进行的项目的流程、宣传文案和我对项目定位的新理解。帮我归档，不要新建乱七八糟的目录。",
+      "expected_output": "Organizes content into Inbox first, links and分流 to existing project pages, Products pages, and Distribution/选题 pages without creating new top-level structure.",
+      "files": []
+    }
+  ]
+}
